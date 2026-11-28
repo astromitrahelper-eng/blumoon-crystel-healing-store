@@ -1,0 +1,8 @@
+{
+  "name": "Bluemoon Crystal Healing Store",
+  "description": "Authentic natural crystals, gemstones, Rudraksha, spiritual malas, bracelets, and spiritual accessories under Bluemoon CK Enterprises.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
